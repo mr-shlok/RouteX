@@ -1,0 +1,172 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+body {
+  background: #f5f6fa;
+  color: #333;
+}
+
+ 
+header{
+    height: 10vh;
+    width: 100%;
+    position: fixed;
+    top: 0;
+    left: 0;
+    background: white;
+    z-index: 1000;
+}
+
+.head{
+    height: 100%;
+    display: grid;
+    grid-template-columns: 15% 40% 35% 10%;
+}
+
+.head1, .head2, .head3, .head4 {
+    height: 100%;
+}
+
+.head1 img{
+    margin-left: 50px;
+    height: 65px;
+}
+
+.head2 button{
+    height: 35px;
+    width: 180px;
+    border: none;
+    background-color: rgb(255, 255, 255);
+    margin-top: 25px;
+    color: gray;
+    font-size: 20px;
+    border-radius: 20px;
+    margin-left: 20px;
+    font-family:'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+
+.head2 button:hover{
+    box-shadow: 0 0 15px #00ff9d, 0 0 40px #00ff9d;
+    transform: scale(1.05);
+}
+
+.head3 input{
+    height: 40px;
+    width: 280px;
+    border-radius: 20px;
+    border: 1px solid lightgrey;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    margin-top: 20px;
+    margin-left: 200px;
+}
+
+.head4 #logo2{
+    margin-top: 15px;
+    font-size: 40px;  
+    color: rgb(111, 104, 104); 
+}
+.head4 #logo2{
+    margin-top: 15px;
+    font-size: 40px;  
+    color: rgb(111, 104, 104); 
+}
+
+.track-section {
+  padding: 60px 20px;
+  text-align: center;
+  margin-top: 40px;
+}
+
+.track-box {
+  margin-top: 20px;
+}
+
+.track-box input {
+  padding: 12px;
+  width: 250px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+}
+
+.track-box button {
+  padding: 12px 20px;
+  background: #fbc531;
+  border: none;
+  cursor: pointer;
+  border-radius: 4px;
+  margin-left: 10px;
+}
+
+.track-box button:hover {
+  background: #e1a800;
+}
+
+.result {
+  background: #fff;
+  margin: 40px auto;
+  max-width: 800px;
+  padding: 30px;
+  border-radius: 8px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+.result h3 {
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+.status {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 30px;
+  flex-wrap: wrap;
+}
+
+.step {
+  text-align: center;
+  flex: 1;
+  position: relative;
+}
+
+.step span {
+  display: inline-block;
+  background: #ccc;
+  color: #fff;
+  width: 40px;
+  height: 40px;
+  line-height: 40px;
+  border-radius: 50%;
+  margin-bottom: 8px;
+}
+
+.step.completed span {
+  background: #44bd32;
+}
+
+.step.active span {
+  background: #0097e6;
+}
+
+.step p {
+  font-size: 14px;
+}
+
+
+.details {
+  border-top: 1px solid #ddd;
+  padding-top: 20px;
+  font-size: 15px;
+}
+
+footer {
+  background: #0a3d62;
+  color: #fff;
+  text-align: center;
+  padding: 15px;
+}
